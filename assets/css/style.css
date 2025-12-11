@@ -1,0 +1,252 @@
+@font-face {
+    font-family: Arimo;
+    src: url(/assets/css/Arimo-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: Tangerine;
+    src: url(/assets/css/Tangerine-Regular.ttf);
+}
+
+:root {
+    --cor-principal: #ff3131;
+    --cor-secundaria: #545454;
+    --cor-terciaria: #737373;
+    --cor-fundo: #f5f5f5;
+    --cor-fundo-escuro: #e0e0e0;
+    --cor-texto-principal: #333333;
+    --cor-texto-secundario: #666666;
+}
+
+*{
+    font-family: Arimo, Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    /* espaçamento entre linhas */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* máximo até as bordas */
+    /* list-style: none; */
+    text-decoration: none;
+    color: var(--cor-texto-principal);
+}
+
+body{
+    background-color: var(--cor-fundo-escuro);
+}
+
+.cabecalho{
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid rgba(255, 49, 49, 0.7);
+}
+.menu-navegacao{
+    display: flex;
+    gap: 60px; 
+    margin-right: 60px; 
+    list-style: none;  
+}
+
+
+main, header, section,footer{
+    background-color: var(--cor-fundo);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 2rem;
+}
+
+.menu-navegacao a{
+    font-weight: 600;
+    font-size: 1.25rem;
+    border: 1px solid var(--cor-principal);
+    border-radius: 10px;
+    padding: 10px;  
+    box-shadow: 2px 2px 5px black;
+    transition: 0.3s;
+}
+
+.menu-navegacao a:hover{
+    color: var(--cor-principal);
+    border-color: var(--cor-fundo);
+}
+.logo{
+    width: 300px;
+}
+
+#home{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    gap: 70px;
+    background-color: var(--cor-fundo);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.img-tangiro img{
+    width: 400px;
+}
+
+.destaque{
+    font-size: 1.5rem;
+    color: var(--cor-principal);
+    margin-bottom: 10px;
+}
+
+h1{
+    font-size: 4.5rem;
+    line-height: 1;
+    color: var(--cor-texto-principal);
+    margin: 20px ;
+    text-align: left;
+}
+
+section{
+    border-bottom: 2px solid var(--cor-principal);
+    padding: 6rem;
+}
+
+.home-texto{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 650px;
+}
+
+.btn{
+    display: inline-block;
+    cursor: pointer;
+    padding: 15px 30px;
+    border-radius: 5px;
+    background-color: var(--cor-principal);
+    color: #fff;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: backgroud-color 0.3s ease;
+}
+
+.btn:hover{
+    box-shadow: 2px 2px 5px black;
+}
+
+.img-sobre-mim img{
+    width: 350px;
+    border-radius: 50%;
+    box-shadow: 2px 4px 8px rgb(0, 0, 0, 0.4);
+}
+
+#sobre{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    text-align: left;
+   }
+
+
+h2{
+    color: var(--cor-principal);
+    font-size: 2.5rem;
+}
+
+#animes{
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    line-height: 2.75;
+}
+
+#animes p{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.img-anime img{
+    width: 600px;
+}
+
+.lista-anime li{
+     font-weight: bold;
+     margin-left: 30px;
+     justify-content: space-around;
+}
+
+#perguntas{
+    display: flex;
+    gap: 70px;
+}
+
+summary{
+    cursor: pointer;
+}
+
+details{
+   background-color: var(--cor-fundo-escuro); 
+   padding: 1rem;
+   margin-top: 30px;
+   border-radius: 20px;
+}
+
+#contato{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+.imagem-contato img{
+    width: 450px;
+    border-radius: 20px;
+    }
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    }
+
+.formulario textarea{
+    height: 100px;
+    resize: none;
+}
+
+.btn-enviar{
+    display: inline-block;
+    cursor: pointer;
+    padding: 15px 30px;
+    border-radius: 5px;
+    background-color: var(--cor-principal);
+    color: #fff;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: backgroud-color 0.3s ease;
+    width: 150px; 
+}
+
+.btn-enviar:hover{
+    box-shadow: 2px 2px 5px black;
+}
+
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.meu-nome{
+    font-family: "Tangerine", cursive;
+    font-size: 1.7rem;
+}
